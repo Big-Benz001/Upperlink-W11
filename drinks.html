@@ -1,0 +1,191 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Savory Bites | Drinks</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fff5f5;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      background-color: #d62f2f;
+      padding: 8px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: white;
+      z-index: 100;
+    }
+    nav img {
+      width: 65px;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+    }
+    nav ul li {
+      margin-left: 20px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+    nav ul li a:hover {
+      font-weight: bold;
+      border-bottom: 2px solid #fff;
+    }
+    header {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), #d62f2f;
+      height: 300px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+    }
+    header h1 {
+      font-size: 48px;
+    }
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+    .item {
+      background: #fff;
+      border-radius: 10px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      transition: 0.3s;
+      display: flex;
+      flex-direction: column;
+    }
+    .item:hover {
+      transform: translateY(-5px) scale(1.03);
+    }
+    .item-image {
+      width: 100%;
+      height: 180px;
+      border-radius: 10px;
+      background-color: #f9f9f9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      margin-bottom: 10px;
+    }
+    .item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .item h3 {
+      margin: 10px 0;
+      color: #d62f2f;
+    }
+    .price {
+      font-weight: bold;
+      color: #7a0808;
+      margin: 5px 0;
+    }
+    .order-btn {
+      background-color: #d62f2f;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: auto;
+      font-weight: bold;
+      transition: background-color 0.3s;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .order-btn:hover {
+      background-color: #7a0808;
+    }
+    footer {
+      background-color: #7a0808;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+<nav>
+  <a href="Savory bites.html">
+    <img src="Savory Bites.png" alt="Savory Bites Logo" />
+  </a>
+  <ul>
+    <li><a href="Savory bites.html">Home</a></li>
+    <li><a href="appetizers.html">Appetizers</a></li>
+    <li><a href="maincourse.html">Main Course</a></li>
+    <li><a href="drinks.html">Drinks</a></li>
+  </ul>
+</nav>
+
+<header><h1>Drinks</h1></header>
+
+<div class="menu">
+  <div class="item">
+    <div class="item-image">
+      <img src="https://images.unsplash.com/photo-1510626176961-4b57d4fbad03" alt="Lemonade" />
+    </div>
+    <h3>Fresh Lemonade</h3>
+    <p>Refreshing homemade lemonade with mint leaves.</p>
+    <p class="price">$3.99</p>
+    <a href="#" class="order-btn">Add to Order</a>
+  </div>
+  <div class="item">
+    <div class="item-image">
+      <img src="Iced Coffee.jpeg" alt="Coffee" />
+    </div>
+    <h3>Iced Coffee</h3>
+    <p>Chilled coffee with milk and a touch of vanilla.</p>
+    <p class="price">$4.49</p>
+    <a href="#" class="order-btn">Add to Order</a>
+  </div>
+  <div class="item">
+    <div class="item-image">
+      <img src="Fruit Cocktail.jpeg" alt="Cocktail" />
+    </div>
+    <h3>Fruit Cocktail</h3>
+    <p>Mixed tropical fruits with a splash of soda.</p>
+    <p class="price">$5.99</p>
+    <a href="#" class="order-btn">Add to Order</a>
+  </div>
+  <div class="item">
+    <div class="item-image">
+      <img src="Berry Smoothie.jpeg" alt="Smoothie" />
+    </div>
+    <h3>Berry Smoothie</h3>
+    <p>Blend of strawberries, blueberries, and yogurt.</p>
+    <p class="price">$6.49</p>
+    <a href="#" class="order-btn">Add to Order</a>
+  </div>
+  <div class="item">
+    <div class="item-image">
+      <img src="Red Wine.jpeg" alt="Wine" />
+    </div>
+    <h3>Red Wine</h3>
+    <p>A glass of fine red wine, full-bodied and smooth.</p>
+    <p class="price">$7.99</p>
+    <a href="#" class="order-btn">Add to Order</a>
+  </div>
+</div>
+
+<footer><p>&copy; 2025 Savory Bites. All Rights Reserved.</p></footer>
+</body>
+</html>

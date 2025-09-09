@@ -1,0 +1,200 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Savory Bites | Main Course</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fff5f5;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      background-color: #d62f2f;
+      padding: 8px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: white;
+      z-index: 100;
+    }
+    nav img {
+      width: 65px;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+    }
+    nav ul li {
+      margin-left: 20px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+    nav ul li a:hover {
+      font-weight: bold;
+      border-bottom: 2px solid #fff;
+    }
+    header {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), #d62f2f;
+      height: 300px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+    }
+    header h1 {
+      font-size: 48px;
+    }
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+    .item {
+      background: #fff;
+      border-radius: 10px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      transition: 0.3s;
+      display: flex;
+      flex-direction: column;
+    }
+    .item:hover {
+      transform: translateY(-5px) scale(1.03);
+    }
+    .item-image {
+      width: 100%;
+      height: 180px;
+      border-radius: 10px;
+      background-color: #f9f9f9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      margin-bottom: 10px;
+    }
+    .item img {
+      width: 100%;
+      height: 100%;
+      object-fit: cover;
+    }
+    .item h3 {
+      margin: 10px 0;
+      color: #d62f2f;
+    }
+    .price {
+      font-weight: bold;
+      color: #7a0808;
+      margin: 5px 0;
+    }
+    .order-btn {
+      background-color: #d62f2f;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: auto;
+      font-weight: bold;
+      transition: background-color 0.3s;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .order-btn:hover {
+      background-color: #7a0808;
+    }
+    footer {
+      background-color: #7a0808;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+<nav>
+  <a href="Savory bites.html">
+    <img src="Savory Bites.png" alt="Savory Bites Logo" />
+  </a>
+  <ul>
+    <li><a href="Savory bites.html">Home</a></li>
+    <li><a href="appetizers.html">Appetizers</a></li>
+    <li><a href="maincourse.html">Main Course</a></li>
+    <li><a href="drinks.html">Drinks</a></li>
+  </ul>
+</nav>
+
+<header><h1>Main Course</h1></header>
+
+<div class="menu">
+  <div class="item">
+    <div class="item-image">
+      <img src="Grilled Stake.jpeg" alt="Steak" />
+    </div>
+    <h3>Grilled Steak</h3>
+    <p>Seasoned steak grilled to perfection, served with sides.</p>
+    <p class="price">$18.99</p>
+    <a href="#" class="order-btn">Add to Order</a>
+  </div>
+  <div class="item">
+    <div class="item-image">
+      <img src="Chicken Alfredo.jpeg" alt="Chicken Alfredo" />
+    </div>
+    <h3>Chicken Alfredo</h3>
+    <p>Creamy pasta with grilled chicken and parmesan.</p>
+    <p class="price">$14.99</p>
+    <a href="#" class="order-btn">Add to Order</a>
+  </div>
+  <div class="item">
+    <div class="item-image">
+      <img src="Pizza.jpeg" alt="Pizza" />
+    </div>
+    <h3>Classic Pizza</h3>
+    <p>Thin-crust pizza topped with mozzarella and fresh basil.</p>
+    <p class="price">$12.99</p>
+    <a href="#" class="order-btn">Add to Order</a>
+  </div>
+  <div class="item">
+    <div class="item-image">
+      <img src="Beef Burger.jpeg" alt="Burger" />
+    </div>
+    <h3>Beef Burger</h3>
+    <p>Juicy grilled beef patty with cheese, lettuce, and tomato.</p>
+    <p class="price">$11.49</p>
+    <a href="#" class="order-btn">Add to Order</a>
+  </div>
+  <div class="item">
+    <div class="item-image">
+      <img src="Sushi Platter.jpeg" alt="Sushi Platter" />
+    </div>
+    <h3>Sushi Platter</h3>
+    <p>Assortment of fresh sushi rolls and sashimi.</p>
+    <p class="price">$19.99</p>
+    <a href="#" class="order-btn">Add to Order</a>
+  </div>
+  <div class="item">
+    <div class="item-image">
+      <img src="Pasta.jpeg" alt="Pasta Bolognese" />
+    </div>
+    <h3>Pasta Bolognese</h3>
+    <p>Traditional Italian pasta with rich tomato meat sauce.</p>
+    <p class="price">$13.49</p>
+    <a href="#" class="order-btn">Add to Order</a>
+  </div>
+</div>
+
+<footer><p>&copy; 2025 Savory Bites. All Rights Reserved.</p></footer>
+</body>
+</html>

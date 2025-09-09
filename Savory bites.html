@@ -1,0 +1,298 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>Savory Bites</title>
+    <style>
+      body {
+        margin: 0;
+        font-family: Arial, sans-serif;
+      }
+      /* Navbar */
+      nav {
+        position: sticky;
+        top: 0;
+        z-index: 1000;
+        background-color: #d62f2f;
+        color: #fff;
+        display: flex;
+        justify-content: space-between;
+        align-items: center;
+        padding: 4px 12px; /* smaller padding */
+        box-sizing: border-box;
+      }
+      nav img {
+        width: 65px; /* smaller logo */
+        height: auto;
+      }
+      nav ul {
+        list-style: none;
+        margin: 0;
+        padding: 0;
+        display: flex;
+        align-items: center;
+      }
+      nav ul li {
+        margin-left: 25px; /* tighter spacing */
+      }
+      nav ul li a {
+        font-size: 0.95rem; 
+        color: #fff;
+        text-decoration: none;
+        padding: 4px 8px; 
+              border-radius: 5px;
+        position: relative;
+        transition: all 0.3s ease;
+      }
+      nav ul li a::after {
+        content: "";
+        position: absolute;
+        bottom: -4px;
+        left: 0;
+        width: 0%;
+        height: 3px;
+        background: #911313;
+        transition: width 0.3s ease;
+      }
+      nav ul li a:hover::after {
+        width: 100%;
+      }
+      nav ul li a:hover {
+        color: #fff;
+        font-weight: bold;
+      }
+      /* Hero */
+      .image-container {
+        position: relative;
+        width: 100%;
+        height: 550px;
+        overflow: hidden;
+      }
+      .image-container img {
+        width: 100%;
+        height: 100%;
+        object-fit: cover;
+        position: absolute;
+        top: 0;
+        left: 0;
+      }
+      .image-container::before {
+        content: "";
+        position: absolute;
+        top: 0;
+        left: 0;
+        width: 100%;
+        height: 100%;
+        background: linear-gradient(
+          to bottom right,
+          #754343cc,
+          #440101cc 70%
+        );
+        z-index: 1;
+      }
+      .image-container p {
+        position: relative;
+        z-index: 2;
+        text-align: center;
+        margin: 0;
+      }
+      #P1 {
+        padding-top: 200px;
+        font-size: 42px;
+        font-weight: bold;
+        color: #fff;
+        text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+      }
+      .image-container button {
+        position: relative;
+        z-index: 2;
+        display: block;
+        margin: 20px auto 0;
+        padding: 10px 20px;
+        font-size: 16px;
+        color: white;
+        background-color: #d62f2f;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+      }
+      .image-container button:hover {
+        background-color: #fff;
+        color: #d62f2f;
+        transform: scale(1.1);
+        box-shadow: 0 3px 8px rgba(0, 0, 0, 0.3);
+        transition: all 0.3s ease;
+      }
+      /* Products Section */
+      .products {
+        display: flex;
+        justify-content: space-around;
+        padding: 40px 20px;
+        background-color: #d62f2f;
+        text-decoration: none;
+      }
+      .products div {
+        text-align: center;
+        width: 20%;
+        text-decoration: none;
+      }
+      .products a {
+        text-decoration: none;
+        color: inherit;
+      }
+      .products div:hover {
+        background-color: #fff5f5;
+        color: #d62f2f;
+        border-radius: 12px;
+        transform: translateY(-6px) scale(1.05);
+        box-shadow: 0 6px 14px rgba(0, 0, 0, 0.25);
+        transition: all 0.3s ease;
+      }
+      .products img {
+        padding-top: 10px;
+        width: 65%;
+        height: 70%;
+        border-radius: 10px;
+        text-decoration: none;
+      }
+      /* Special Offers */
+      .special-offers {
+        display: flex;
+        justify-content: space-around;
+        align-items: center;
+        padding: 40px 20px;
+        background-color: #771919;
+        flex-wrap: wrap;
+        color: white;
+      }
+      .special-offers img {
+        width: 300px;
+        border-radius: 10px;
+        margin-bottom: 20px;
+      }
+      .special-offers div {
+        max-width: 500px;
+        text-align: left;
+      }
+      .special-offers button {
+        margin-top: 10px;
+        padding: 10px 20px;
+        background-color: #f3ac4d;
+        color: #fff;
+        border: none;
+        border-radius: 5px;
+        cursor: pointer;
+        font-weight: bold;
+      }
+      .special-offers button:hover {
+        background-color: #fff;
+        color: #d62f2f;
+        transform: scale(1.1);
+        box-shadow: 0 4px 10px rgba(214, 47, 47, 0.6);
+        transition: all 0.3s ease;
+      }
+      /* Contact */
+      .contact {
+        background-color: #af2c2c;
+        padding: 60px 20px;
+        text-align: center;
+      }
+      .contact h1 {
+        font-size: 32px;
+        margin-bottom: 20px;
+        color: #0077b6;
+      }
+      .contact p {
+        font-size: 18px;
+        margin-bottom: 20px;
+      }
+      .contact a {
+        display: inline-block;
+        margin: 10px;
+        padding: 12px 20px;
+        background: #d62f2f;
+        color: white;
+        text-decoration: none;
+        border-radius: 6px;
+      }
+      .contact a:hover {
+        background-color: #fff;
+        color: #f3ac4d;
+        transform: scale(1.05);
+        box-shadow: 0 3px 6px rgba(0, 0, 0, 0.2);
+        transition: all 0.3s ease;
+      }
+      /* Footer */
+      footer {
+        background-color: #7a0808;
+        color: white;
+        text-align: center;
+        padding: 20px;
+      }
+    </style>
+  </head>
+  <body>
+    <nav>
+      <a href="#"><img src="Savory Bites.png" alt="Savory Bites Logo" /></a>
+      <ul>
+        <li><a href="#home">Home</a></li>
+        <li><a href="#about">About Us</a></li>
+        <li><a href="#products">Menu</a></li>
+        <li><a href="#contact">Contact Us</a></li>
+      </ul>
+    </nav>
+    <div class="image-container">
+      <img
+        src="percision-blog-header-junk-food-102323.jpg"
+        alt="background image"
+      />
+      <p id="P1">Welcome To Our Restaurant</p>
+      <button onclick="document.getElementById('products').scrollIntoView();">
+        View Menu
+      </button>
+    </div>
+   <div class="products" id="products">
+  <div class="product1">
+    <a href="appetizers.html">
+      <img src="Cresent Vegetable Appetizers.jpg" alt="Appetizers">
+      <h3>Appetizers</h3>
+    </a>
+  </div>
+  <div class="product2">
+    <a href="maincourse.html">
+      <img src="Main Course.jpg" alt="Main Course" />
+      <h3>Main Course</h3>
+    </a>
+  </div>
+  <div class="product3">
+    <a href="drinks.html">
+      <img src="Drinks.jpg" alt="Drinks" />
+      <h3>Drinks</h3>
+    </a>
+  </div>
+</div>
+    <div class="special-offers">
+      <img src="Special offers.jpg" alt="Special Offers" />
+      <div>
+        <h3>Special Offers</h3>
+        <p>
+          50% OFF on All Pizzas – Today Only! Craving cheesy goodness? Enjoy any
+          pizza of your choice at half the price. Don’t miss this delicious deal
+          – order now and treat yourself!
+        </p>
+        <button>Order Pizza Now</button>
+      </div>
+    </div>
+    <div class="contact" id="contact">
+      <h1>Contact Us</h1>
+      <p>We’re just a message away. Reach out to us via WhatsApp or Email:</p>
+      <a href="https://wa.me/2348075300499" target="_blank">WhatsApp Us</a>
+      <a href="mailto:info@savorybites.com">Email Us</a>
+    </div>
+    <!-- Footer -->
+    <footer>
+      <p>&copy; 2025 Savory Bites. All Rights Reserved.</p>
+    </footer>
+  </body>
+</html>

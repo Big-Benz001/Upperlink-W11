@@ -1,0 +1,224 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+  <title>Savory Bites | Appetizers</title>
+  <style>
+    body {
+      margin: 0;
+      font-family: Arial, sans-serif;
+      background-color: #fff5f5;
+    }
+    nav {
+      position: sticky;
+      top: 0;
+      background-color: #d62f2f;
+      padding: 8px 20px;
+      display: flex;
+      justify-content: space-between;
+      align-items: center;
+      color: white;
+      z-index: 100;
+    }
+    nav img {
+      width: 65px;
+    }
+    nav ul {
+      list-style: none;
+      display: flex;
+      margin: 0;
+      padding: 0;
+    }
+    nav ul li {
+      margin-left: 20px;
+    }
+    nav ul li a {
+      color: white;
+      text-decoration: none;
+      font-size: 0.95rem;
+    }
+    nav ul li a:hover {
+      font-weight: bold;
+      border-bottom: 2px solid #fff;
+    }
+    header {
+      background: linear-gradient(rgba(0,0,0,0.6), rgba(0,0,0,0.6)), #d62f2f;
+      height: 300px;
+      display: flex;
+      justify-content: center;
+      align-items: center;
+      color: white;
+      text-shadow: 2px 2px 6px rgba(0, 0, 0, 0.6);
+    }
+    header h1 {
+      font-size: 48px;
+    }
+    .menu {
+      display: grid;
+      grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+      gap: 20px;
+      padding: 40px;
+    }
+    .item {
+      background: #fff;
+      border-radius: 10px;
+      padding: 15px;
+      text-align: center;
+      box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+      transition: 0.3s;
+      display: flex;
+      flex-direction: column;
+    }
+    .item:hover {
+      transform: translateY(-5px) scale(1.03);
+    }
+    .item-image {
+      width: 100%;
+      height: 180px;
+      border-radius: 10px;
+      background-color: #f9f9f9;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      overflow: hidden;
+      margin-bottom: 10px;
+    }
+    .item-image-placeholder {
+      width: 100%;
+      height: 100%;
+      display: flex;
+      align-items: center;
+      justify-content: center;
+      background: linear-gradient(45deg, #ffcccc, #ff9999);
+      color: #7a0808;
+      font-weight: bold;
+    }
+    .item h3 {
+      margin: 10px 0;
+      color: #d62f2f;
+    }
+    .price {
+      font-weight: bold;
+      color: #7a0808;
+      margin: 5px 0;
+    }
+    .order-btn {
+      background-color: #d62f2f;
+      color: white;
+      border: none;
+      padding: 10px 15px;
+      border-radius: 5px;
+      cursor: pointer;
+      margin-top: auto;
+      font-weight: bold;
+      transition: background-color 0.3s;
+      text-decoration: none;
+      display: inline-block;
+    }
+    .order-btn:hover {
+      background-color: #7a0808;
+    }
+    footer {
+      background-color: #7a0808;
+      color: white;
+      text-align: center;
+      padding: 20px;
+      margin-top: 30px;
+    }
+  </style>
+</head>
+<body>
+<nav>
+  <a href="Savory bites.html">
+    <img src="Savory Bites.png" alt="Savory Bites Logo" />
+  </a>
+  <ul>
+    <li><a href="Savory bites.html">Home</a></li>
+    <li><a href="appetizers.html">Appetizers</a></li>
+    <li><a href="maincourse.html">Main Course</a></li>
+    <li><a href="drinks.html">Drinks</a></li>
+  </ul>
+</nav>
+
+
+  <header><h1>Appetizers</h1></header>
+
+  <div class="menu">
+    <div class="item">
+      <div class="item-image">
+        <div><img src="Spring Roll.jpeg" alt=""></div>
+      </div>
+      <h3>Spring Rolls</h3>
+      <p>Crispy rolls stuffed with vegetables and served with chili sauce.</p>
+      <p class="price">$6.99</p>
+      <a href="#" class="order-btn">Add to Order</a>
+    </div>
+    <div class="item">
+      <div class="item-image">
+        <div><img src="Gralic Bread.jpeg" alt=""></div>
+      </div>
+      <h3>Garlic Bread</h3>
+      <p>Toasted bread topped with garlic butter and herbs.</p>
+      <p class="price">$5.99</p>
+      <a href="#" class="order-btn">Add to Order</a>
+    </div>
+    <div class="item">
+      <div class="item-image">
+        <div><img src="Chicken Wings.jpeg" alt=""></div>
+      </div>
+      <h3>Chicken Wings</h3>
+      <p>Juicy wings tossed in BBQ or spicy glaze.</p>
+      <p class="price">$8.99</p>
+      <a href="#" class="order-btn">Add to Order</a>
+    </div>
+    <div class="item">
+      <div class="item-image">
+        <div><img src=" Sticks.jpeg" alt=""></div>
+      </div>
+      <h3>Mozzarella Sticks</h3>
+      <p>Crispy fried mozzarella with marinara dipping sauce.</p>
+      <p class="price">$7.49</p>
+      <a href="#" class="order-btn">Add to Order</a>
+    </div>
+    <div class="item">
+      <div class="item-image">
+        <div><img src="bruschetta.jpeg" alt=""></div>
+      </div>
+      <h3>Bruschetta</h3>
+      <p>Toasted bread topped with fresh tomatoes, basil, and garlic.</p>
+      <p class="price">$6.99</p>
+      <a href="#" class="order-btn">Add to Order</a>
+    </div>
+    <div class="item">
+      <div class="item-image">
+        <div><img src="Stuffed Mushrooms.jpeg" alt=""></div>
+      </div>
+      <h3>Stuffed Mushrooms</h3>
+      <p>Mushroom caps filled with herbed cream cheese and breadcrumbs.</p>
+      <p class="price">$7.99</p>
+      <a href="#" class="order-btn">Add to Order</a>
+    </div>
+    <div class="item">
+      <div class="item-image">
+        <div><img src="Onion Rings.jpeg" alt=""></div>
+      </div>
+      <h3>Onion Rings</h3>
+      <p>Golden beer-battered onion rings with tangy dipping sauce.</p>
+      <p class="price">$5.99</p>
+      <a href="#" class="order-btn">Add to Order</a>
+    </div>
+    <div class="item">
+      <div class="item-image">
+        <div><img src="Potato Skins.jpeg" alt=""></div>
+      </div>
+      <h3>Potato Skins</h3>
+      <p>Crispy potato shells filled with cheese, bacon, and green onions.</p>
+      <p class="price">$8.49</p>
+      <a href="#" class="order-btn">Add to Order</a>
+    </div>
+  </div>
+
+  <footer><p>&copy; 2025 Savory Bites. All Rights Reserved.</p></footer>
+</body>
+</html>
